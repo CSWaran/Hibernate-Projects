@@ -1,0 +1,31 @@
+package com.example.CRUD;
+
+import org.hibernate.Session;
+import org.hibernate.SessionFactory;
+import org.hibernate.Transaction;
+import org.hibernate.cfg.Configuration;
+
+import com.example.entities.table;
+
+
+public class App 
+{
+    public static void main( String[] args )
+    {
+    	
+    	Configuration con = new Configuration();
+    	
+    	SessionFactory sf = con.buildSessionFactory();
+    	
+    	Session s = sf.openSession();
+    	
+    	Transaction t = s.beginTransaction();
+    	
+    	s.save();
+    	t.commit();
+    	
+    	
+    	
+        
+    }
+}

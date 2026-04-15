@@ -1,0 +1,5 @@
+package com.example.HibernateTest.Entity;
+
+public class Input {
+
+}

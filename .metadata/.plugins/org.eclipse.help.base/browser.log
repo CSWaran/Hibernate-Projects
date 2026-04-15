@@ -1,0 +1,5 @@
+
+Apr 15, 2026 09:16:37.439 NEW SESSION
+Apr 15, 2026 09:16:37.439 which: no mozilla in (/usr/local/bin:/usr/bin:/usr/local/sbin:/var/lib/flatpak/exports/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl)
+Apr 15, 2026 09:16:37.441 which: no netscape in (/usr/local/bin:/usr/bin:/usr/local/sbin:/var/lib/flatpak/exports/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl)
+Apr 15, 2026 09:16:37.442 /usr/bin/firefox
